@@ -110,7 +110,7 @@ Asistente conversacional con Gemini que responde sobre los jugadores de la cuent
 
 ### 🔌 Servidor MCP (Model Context Protocol)
 
-Servidor MCP independiente, desarrollado para ampliar la integración de Padel Scouter con asistentes y agentes de inteligencia artificial.
+Servidor MCP independiente desarrollado y desplegado en Render como prueba de concepto (PoC) para explorar la integración de Padel Scouter con asistentes y agentes de inteligencia artificial. Actualmente no está integrado en la aplicación web principal.
 
 - Seis herramientas de consulta de solo lectura.
 - Transporte Streamable HTTP.
@@ -149,10 +149,10 @@ RBAC (control de acceso basado en roles) con permisos granulares, una única fue
 | `entrenador` | `ROSTER` | 25 | Los de `jugador` + restaurar jugadores, comparar, generar y descargar informes |
 | `jugador` | `OWN` | 2 | CRUD de jugadores y partidos propios, estadísticas, IA, torneos y notificaciones |
 
-- **27 permisos** con nomenclatura `recurso.accion` (por ejemplo `players.update`, `users.suspend`)
+- **28 permisos** con nomenclatura `recurso.accion` (por ejemplo `players.update`, `users.suspend` y `agent.use`)
 - **Permiso `agent.use`:** permite utilizar el agente conversacional de IA a los tres roles, restringiendo las consultas a los jugadores propios del usuario.
 - **Ownership** por `owner_id`, asignado en el servidor desde el usuario autenticado
-- **Lectura frente a escritura**: las operaciones sobre recursos de otro propietario responden `404`, también para el administrador
+- **Lectura frente a escritura**: el administrador dispone de permisos adicionales de lectura, pero no puede modificar ni eliminar recursos de otros propietarios. El agente de IA restringe las consultas a los jugadores propios del usuario.
 - Las restricciones se aplican **en el backend**, no ocultando datos en el cliente
 
 ## 🧑‍💼 Panel de administración
@@ -247,7 +247,9 @@ El proyecto completo (API, servicios, infraestructura, plantillas, migraciones y
 
 ## 🧪 Testing
 
-El proyecto completo suma **590 tests automatizados**: 263 superados y 327 de integración.
+Última ejecución registrada del proyecto completo:
+
+**591 tests automatizados**, con **590 superados y 1 omitido**. Incluye 263 tests unitarios superados y 327 de integración.
 
 Áreas cubiertas: Power Level y reglas de puntuación, validación de contraseñas y seguridad, análisis de IA, política RBAC y permisos, ownership y scopes, estadísticas por propietario, panel de administración y suspensión de cuentas, PDFs, chatbot y notificaciones.
 
@@ -295,7 +297,7 @@ En este repositorio se incluyen los tests unitarios de la muestra de código.
 - **Autorización seria**: RBAC fail-closed, permisos granulares y ownership aplicado en el backend, con tests de seguridad
 - **IA aplicada**: análisis con Gemini, RAG sobre documentación oficial, caché y degradación controlada
 - **Seguridad**: buenas prácticas OWASP, autenticación JWT, rate limiting y auditoría de acciones de administración
-- **Calidad**: 494 tests automatizados y migraciones versionadas
+- **Calidad**: 590 tests superados en la última ejecución registrada y migraciones versionadas.
 - **Producto completo**: backend, interfaz, generación de PDF, despliegue en la nube con PostgreSQL y Redis gestionados
 
 ---
@@ -307,7 +309,7 @@ En este repositorio se incluyen los tests unitarios de la muestra de código.
 - [ ] Importación masiva de jugadores y partidos (CSV/Excel)
 - [ ] Catálogo global de jugadores y estadísticas globales del sistema para administración
 - [ ] Asignación explícita entrenador ↔ jugador
-- [ ] Tests E2E y CI/CD con GitHub Actions
+- [ ] Tests E2E y ampliación de CI/CD con GitHub Actions al conjunto de la aplicación.
 - [ ] PWA o aplicación móvil
 
 ---
