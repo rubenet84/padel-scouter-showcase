@@ -10,7 +10,7 @@
   🎓 Trabajo Fin de Máster • FastAPI • Clean Architecture • PostgreSQL • IA con Gemini • RAG • Docker
 </p>
 
-> 📌 **Este repositorio es un escaparate (showcase) del proyecto.** Contiene la documentación, las capturas, el vídeo y una **muestra de código** (capa de dominio y tests unitarios). El código completo es privado; puedo facilitar acceso a procesos de selección bajo petición: [Ruben829@msn.com](mailto:Ruben829@msn.com).
+> 📌 **Este repositorio es un escaparate (showcase) del proyecto.** Contiene la documentación, las capturas, el vídeo y una **muestra de código** (capa de dominio y tests unitarios). El código completo es privado; puedo facilitar acceso a procesos de selección bajo petición: [Rubenet1984@gmail.com](mailto:Rubenet1984@gmail.com).
 
 **Estado del proyecto:** ✅ Finalizado (Trabajo Fin de Máster 2026)
 
@@ -20,7 +20,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.138-009688.svg)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791.svg)](https://www.postgresql.org/)
 [![Redis](https://img.shields.io/badge/Redis-7-DC382D.svg)](https://redis.io/)
-[![Tests](https://img.shields.io/badge/tests-406%20passed-brightgreen.svg)](#-testing)
+[![Tests](https://img.shields.io/badge/tests-590%20passed-brightgreen.svg)](#-testing)
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey.svg)](LICENSE.txt)
 
 ---
@@ -233,7 +233,7 @@ El proyecto completo (API, servicios, infraestructura, plantillas, migraciones y
 
 ## 🧪 Testing
 
-El proyecto completo suma **494 tests automatizados**: 172 unitarios y 322 de integración.
+El proyecto completo suma **590 tests automatizados**: 263 superados y 327 de integración.
 
 Áreas cubiertas: Power Level y reglas de puntuación, validación de contraseñas y seguridad, análisis de IA, política RBAC y permisos, ownership y scopes, estadísticas por propietario, panel de administración y suspensión de cuentas, PDFs, chatbot y notificaciones.
 
@@ -293,7 +293,7 @@ En este repositorio se incluyen los tests unitarios de la muestra de código.
 - [ ] Importación masiva de jugadores y partidos (CSV/Excel)
 - [ ] Catálogo global de jugadores y estadísticas globales del sistema para administración
 - [ ] Asignación explícita entrenador ↔ jugador
-- [ ] Tests E2E y CI/CD con GitHub Actions
+- [ ] Tests E2E y CI/CD con GitHub Actions (CI parcial implementada para MCP)
 - [ ] PWA o aplicación móvil
 
 ---
@@ -308,10 +308,10 @@ Código publicado solo para evaluación y portfolio. © 2026 Rubén Rebollo Rua.
 
 **Rubén Rebollo Rua**
 
-- 📧 [Ruben829@msn.com](mailto:Ruben829@msn.com)
+- 📧 [Rubenet1984@gmail.com](mailto:Rubenet1984@gmail.com)
 - 💻 [github.com/rubenet84](https://github.com/rubenet84)
-- 🎓 Máster en Desarrollo con IA
-- 📅 2026
+- 🎓 Máster de Desarrollo con IA
+- 📅 24/09/2026
 <!-- Añade aquí tu LinkedIn si quieres -->
 
 ---
