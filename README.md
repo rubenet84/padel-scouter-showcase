@@ -108,6 +108,19 @@ Asistente conversacional con Gemini que responde sobre los jugadores de la cuent
 - **Transparencia:** muestra las fuentes consultadas y nunca expone identificadores internos.
 - **Tests con el modelo simulado**, sin depender de la API.
 
+### 🔌 Servidor MCP (Model Context Protocol)
+
+Servidor MCP independiente, desarrollado para ampliar la integración de Padel Scouter con asistentes y agentes de inteligencia artificial.
+
+- Seis herramientas de consulta de solo lectura.
+- Transporte Streamable HTTP.
+- Autenticación Bearer y control de acceso.
+- Aislamiento de datos entre usuarios.
+- Rate limiting y observabilidad de operaciones.
+- Workflow de integración continua con GitHub Actions.
+- Suite determinista de 34 casos de evaluación.
+- Despliegue independiente en Render.
+
 ### 🤖 Inteligencia Artificial
 
 - **Análisis de jugador** con Gemini 2.5 Flash: descripción, fortalezas, debilidades y plan de mejora en 3 fases
@@ -137,6 +150,7 @@ RBAC (control de acceso basado en roles) con permisos granulares, una única fue
 | `jugador` | `OWN` | 2 | CRUD de jugadores y partidos propios, estadísticas, IA, torneos y notificaciones |
 
 - **27 permisos** con nomenclatura `recurso.accion` (por ejemplo `players.update`, `users.suspend`)
+- **Permiso `agent.use`:** permite utilizar el agente conversacional de IA a los tres roles, restringiendo las consultas a los jugadores propios del usuario.
 - **Ownership** por `owner_id`, asignado en el servidor desde el usuario autenticado
 - **Lectura frente a escritura**: las operaciones sobre recursos de otro propietario responden `404`, también para el administrador
 - Las restricciones se aplican **en el backend**, no ocultando datos en el cliente
@@ -293,7 +307,7 @@ En este repositorio se incluyen los tests unitarios de la muestra de código.
 - [ ] Importación masiva de jugadores y partidos (CSV/Excel)
 - [ ] Catálogo global de jugadores y estadísticas globales del sistema para administración
 - [ ] Asignación explícita entrenador ↔ jugador
-- [ ] Tests E2E y CI/CD con GitHub Actions (CI parcial implementada para MCP)
+- [ ] Tests E2E y CI/CD con GitHub Actions
 - [ ] PWA o aplicación móvil
 
 ---
