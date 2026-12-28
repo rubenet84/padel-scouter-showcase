@@ -59,6 +59,9 @@ class Permission(str, Enum):
     # ── Inteligencia Artificial ─────────────────────────────────
     AI_ANALYZE = "ai.analyze"
     AI_CHAT = "ai.chat"
+    
+    # ── Agente conversacional ───────────────────────────────────
+    AGENT_USE = "agent.use"
 
     # ── Informes ────────────────────────────────────────────────
     REPORTS_GENERATE = "reports.generate"
@@ -107,6 +110,7 @@ _PLAYER_PERMISSIONS: frozenset[Permission] = frozenset({
     Permission.STATS_READ,
     Permission.AI_ANALYZE,
     Permission.AI_CHAT,
+    Permission.AGENT_USE,
     Permission.TOURNAMENTS_CREATE,
     Permission.TOURNAMENTS_READ,
     Permission.TOURNAMENTS_UPDATE,
